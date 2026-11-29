@@ -5135,6 +5135,12 @@
     "reviews": 0,
     "total": 1
   },
+  "SoundSliced": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "Sowaters": {
     "merged_prs": 0,
     "issues": 1,
@@ -7266,6 +7272,12 @@
     "total": 1
   },
   "asaphaaning": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "asci-00": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
@@ -10837,9 +10849,9 @@
   },
   "gidrokolbaska": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "gina17": {
     "merged_prs": 0,
@@ -12569,6 +12581,12 @@
     "reviews": 0,
     "total": 2
   },
+  "jipeng6036-del": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "jjblack27moloi-spec": {
     "merged_prs": 0,
     "issues": 1,
@@ -12769,9 +12787,9 @@
   },
   "jose-pr": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "josedquiroz18-creator": {
     "merged_prs": 0,
@@ -15635,6 +15653,12 @@
     "reviews": 0,
     "total": 2
   },
+  "ngabr3682": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "nhh1500": {
     "merged_prs": 0,
     "issues": 1,
@@ -16532,8 +16556,8 @@
   "pq": {
     "merged_prs": 102,
     "issues": 46,
-    "reviews": 228,
-    "total": 376
+    "reviews": 230,
+    "total": 378
   },
   "praba-karan-youcloud": {
     "merged_prs": 0,
@@ -20227,9 +20251,9 @@
   },
   "wperchinumio": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "wratheus": {
     "merged_prs": 1,
@@ -20341,9 +20365,9 @@
   },
   "xianjianlf2": {
     "merged_prs": 1,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 2
+    "total": 3
   },
   "xianjie-li": {
     "merged_prs": 0,

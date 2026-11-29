@@ -137,6 +137,12 @@
     "reviews": 0,
     "total": 1
   },
+  "SoundSliced": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "StanoJakAcc": {
     "merged_prs": 0,
     "issues": 1,
@@ -216,6 +222,12 @@
     "total": 6
   },
   "antor-ifad": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "asci-00": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
@@ -361,9 +373,9 @@
   },
   "gidrokolbaska": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "gj241": {
     "merged_prs": 0,
@@ -461,6 +473,12 @@
     "reviews": 1,
     "total": 2
   },
+  "jipeng6036-del": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "jmagman": {
     "merged_prs": 5,
     "issues": 2,
@@ -475,9 +493,9 @@
   },
   "jose-pr": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "jwinarske": {
     "merged_prs": 1,
@@ -611,6 +629,12 @@
     "reviews": 0,
     "total": 1
   },
+  "ngabr3682": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "ostracizedinnovations": {
     "merged_prs": 0,
     "issues": 1,
@@ -656,8 +680,8 @@
   "pq": {
     "merged_prs": 5,
     "issues": 1,
-    "reviews": 5,
-    "total": 11
+    "reviews": 7,
+    "total": 13
   },
   "qeepcologne": {
     "merged_prs": 0,
@@ -834,6 +858,12 @@
     "total": 1
   },
   "wperchinumio": {
+    "merged_prs": 0,
+    "issues": 2,
+    "reviews": 0,
+    "total": 2
+  },
+  "xianjianlf2": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
