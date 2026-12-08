@@ -11,12 +11,16 @@ This report records the Q4 2026 partner team verification audit for `@flutter/pa
 
 | Contributor | Partner team | Role | 12m activity snapshot |
 | :--- | :--- | :--- | :--- |
+| @andogq | `@flutter/canonical` | Maintainer | 0 contributions |
 | @knopp | `@flutter/canonical` | Maintainer | 18 contributions |
 | @mattkae | `@flutter/canonical` | Maintainer | 51 contributions |
 | @paul-geoghegan | `@flutter/canonical` | Maintainer | 0 contributions |
 | @robert-ancell | `@flutter/canonical` | Maintainer | 33 contributions |
 | @Saviq | `@flutter/canonical` | Maintainer | 0 contributions |
+| @cs-carlos-vallejo | `@flutter/cloudsufi` | Maintainer | 0 contributions |
+| @cs-rodrigo-canepa | `@flutter/cloudsufi` | Maintainer | 0 contributions |
 | @danielleon-cmd | `@flutter/cloudsufi` | Maintainer | 5 contributions |
+| @DiegoYeyoDev | `@flutter/cloudsufi` | Maintainer | 0 contributions |
 | @ronit-cloudsufi | `@flutter/cloudsufi` | Maintainer | 0 contributions |
 | @victogomez-cs | `@flutter/cloudsufi` | Maintainer | 15 contributions |
 | @jokerttu | `@flutter/codemate` | Maintainer | 0 contributions |

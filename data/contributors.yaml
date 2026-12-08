@@ -1,6 +1,6 @@
 # Flutter Contributor Ladder Roster
 # Source of truth for Flutter contributor roles and permissions.
-# Last updated: 2026-11-04
+# Last updated: 2026-12-08
 
 maintainers:
   # Maintainers on the Flutter team (@flutter/googlers and @flutter/partners)
@@ -16,17 +16,13 @@ maintainers:
       role: maintainer
     - username: ananci
       role: maintainer
-    - username: anderdobo
-      role: maintainer
     - username: andrewkolos
       role: maintainer
     - username: andywolff
       role: maintainer
-    - username: another-rex
-      role: maintainer
     - username: apwilson
       role: maintainer
-    - username: arbreng
+    - username: aroogle
       role: maintainer
     - username: athomas
       role: maintainer
@@ -38,6 +34,8 @@ maintainers:
       role: maintainer
     - username: bparrishMines
       role: maintainer
+    - username: braedons
+      role: maintainer
     - username: brianquinlan
       role: maintainer
     - username: bwilkerson
@@ -46,15 +44,7 @@ maintainers:
       role: maintainer
     - username: CarlosMendonca
       role: maintainer
-    - username: caroqliu
-      role: maintainer
-    - username: catharp
-      role: maintainer
     - username: cbracken
-      role: maintainer
-    - username: chandarrengoog
-      role: maintainer
-    - username: chaselatta
       role: maintainer
     - username: chingjun
       role: maintainer
@@ -62,17 +52,15 @@ maintainers:
       role: maintainer
     - username: chrisraygill
       role: maintainer
-    - username: ChristianEdwardPadilla
-      role: maintainer
     - username: chunhtai
+      role: maintainer
+    - username: chwhelan
       role: maintainer
     - username: cj-radcliff
       role: maintainer
     - username: cligh
       role: maintainer
     - username: conooi
-      role: maintainer
-    - username: cpsloal
       role: maintainer
     - username: craiglabenz
       role: maintainer
@@ -82,17 +70,13 @@ maintainers:
       role: maintainer
     - username: dcharkes
       role: maintainer
-    - username: di
-      role: maintainer
     - username: ditman
       role: maintainer
     - username: dkwingsmt
       role: maintainer
     - username: domesticmouse
       role: maintainer
-    - username: dustingreen
-      role: maintainer
-    - username: eieio
+    - username: eernstg
       role: maintainer
     - username: elliette
       role: maintainer
@@ -102,33 +86,19 @@ maintainers:
       role: maintainer
     - username: essjay05
       role: maintainer
-    - username: ethanalee-work
-      role: maintainer
-    - username: everyplace
-      role: maintainer
     - username: eyebrowsoffire
       role: maintainer
     - username: flar
       role: maintainer
-    - username: flutter-zl
-      role: maintainer
     - username: gaaclarke
-      role: maintainer
-    - username: GemmaJAy
-      role: maintainer
-    - username: gitrey
       role: maintainer
     - username: gmackall
       role: maintainer
     - username: goderbauer
       role: maintainer
-    - username: grouma
-      role: maintainer
     - username: gspencergoog
       role: maintainer
     - username: guidezpl
-      role: maintainer
-    - username: h9jiang
       role: maintainer
     - username: hannah-hyj
       role: maintainer
@@ -140,17 +110,11 @@ maintainers:
       role: maintainer
     - username: ievdokdm
       role: maintainer
-    - username: iinozemtsev
-      role: maintainer
-    - username: InMatrix
+    - username: innkuika
       role: maintainer
     - username: itsjustkevin
       role: maintainer
-    - username: jacob314
-      role: maintainer
     - username: jacobsimionato
-      role: maintainer
-    - username: jaeheon
       role: maintainer
     - username: jakemac53
       role: maintainer
@@ -162,11 +126,7 @@ maintainers:
       role: maintainer
     - username: jesswrd
       role: maintainer
-    - username: jiahaog
-      role: maintainer
     - username: jmagman
-      role: maintainer
-    - username: joefspiro
       role: maintainer
     - username: johnmccutchan
       role: maintainer
@@ -174,17 +134,9 @@ maintainers:
       role: maintainer
     - username: johnpryan
       role: maintainer
-    - username: johnsonmh
-      role: maintainer
     - username: jonasfj
       role: maintainer
-    - username: jonathanmetzman
-      role: maintainer
     - username: josemontespg
-      role: maintainer
-    - username: joshualitt
-      role: maintainer
-    - username: jq129398
       role: maintainer
     - username: jrwang
       role: maintainer
@@ -200,6 +152,8 @@ maintainers:
       role: maintainer
     - username: kallentu
       role: maintainer
+    - username: katrielleveslenio
+      role: maintainer
     - username: keertip
       role: maintainer
     - username: kentnguyen99
@@ -208,11 +162,7 @@ maintainers:
       role: maintainer
     - username: kevmoo
       role: maintainer
-    - username: kevya-google
-      role: maintainer
     - username: khanhnwin
-      role: maintainer
-    - username: kkboateng
       role: maintainer
     - username: lamek
       role: maintainer
@@ -226,21 +176,25 @@ maintainers:
       role: maintainer
     - username: LouiseHsu
       role: maintainer
+    - username: lrhn
+      role: maintainer
+    - username: LTPhantom
+      role: maintainer
+    - username: malandr2
+      role: maintainer
     - username: mariamhas
       role: maintainer
     - username: Markzipan
       role: maintainer
-    - username: MaryaBelanger
-      role: maintainer
     - username: maryx
+      role: maintainer
+    - username: math1man
       role: maintainer
     - username: mboetger
       role: maintainer
     - username: mbrase
       role: maintainer
     - username: mdebbar
-      role: maintainer
-    - username: michaelkedar
       role: maintainer
     - username: mit-mit
       role: maintainer
@@ -252,27 +206,13 @@ maintainers:
       role: maintainer
     - username: munificent
       role: maintainer
-    - username: MuthuGCodes
-      role: maintainer
     - username: nan-yu
       role: maintainer
     - username: natebosch
       role: maintainer
-    - username: nickyringland
-      role: maintainer
     - username: nshahan
       role: maintainer
-    - username: nuritzi
-      role: maintainer
     - username: okorohelijah
-      role: maintainer
-    - username: oliverchang
-      role: maintainer
-    - username: omerlevran46
-      role: maintainer
-    - username: peixinli
-      role: maintainer
-    - username: pennzht
       role: maintainer
     - username: Piinks
       role: maintainer
@@ -286,13 +226,13 @@ maintainers:
       role: maintainer
     - username: QuncCccccc
       role: maintainer
+    - username: rakudrama
+      role: maintainer
     - username: redbrogdon
       role: maintainer
     - username: reidbaker
       role: maintainer
     - username: renaudd
-      role: maintainer
-    - username: renyou
       role: maintainer
     - username: Renzo-Olivares
       role: maintainer
@@ -316,9 +256,13 @@ maintainers:
       role: maintainer
     - username: sigurdm
       role: maintainer
+    - username: sinanoz-google
+      role: maintainer
     - username: snikiche
       role: maintainer
     - username: sokoloff06
+      role: maintainer
+    - username: sorensp-goog
       role: maintainer
     - username: srawlins
       role: maintainer
@@ -326,15 +270,7 @@ maintainers:
       role: maintainer
     - username: sstrickl
       role: maintainer
-    - username: stef-luo
-      role: maintainer
     - username: stereotype441
-      role: maintainer
-    - username: stevemessick
-      role: maintainer
-    - username: studgeek
-      role: maintainer
-    - username: suertreus
       role: maintainer
     - username: szakarias
       role: maintainer
@@ -342,54 +278,55 @@ maintainers:
       role: maintainer
     - username: tarrinneal
       role: maintainer
-    - username: tasnim-khan
-      role: maintainer
     - username: thagomizer
       role: maintainer
-    - username: thkim1011
-      role: maintainer
-    - username: timothyhoang-google
+    - username: tpiaggio
       role: maintainer
     - username: twerske
-      role: maintainer
-    - username: uysalere
       role: maintainer
     - username: vashworth
       role: maintainer
     - username: victorsanni
       role: maintainer
-    - username: vivahome2
+    - username: vpm238
       role: maintainer
     - username: vsmenon
       role: maintainer
     - username: walley892
       role: maintainer
-    - username: xster
-      role: maintainer
     - username: yjbanov
       role: maintainer
     - username: zanderso
       role: maintainer
-    - username: zhenqiu1101
-      role: maintainer
     - username: zijiehe-google-com
-      role: maintainer
-    - username: zoeyfan
       role: maintainer
     - username: zxdan-git
       role: maintainer
   partners:
+    - username: andogq
+      team: "@flutter/canonical"
+      role: maintainer
     - username: bdero
       team: "@flutter/flutter_gpu"
+      role: maintainer
+    - username: cs-carlos-vallejo
+      team: "@flutter/cloudsufi"
+      role: maintainer
+    - username: cs-rodrigo-canepa
+      team: "@flutter/cloudsufi"
       role: maintainer
     - username: danielleon-cmd
       team: "@flutter/cloudsufi"
       role: maintainer
     - username: DanTup
       team: "@flutter/partners"
+      discord: "DanTup"
       role: maintainer
     - username: danxorzum
       team: "@flutter/virtusa"
+      role: maintainer
+    - username: DiegoYeyoDev
+      team: "@flutter/cloudsufi"
       role: maintainer
     - username: Dipakkumarjena
       team: "@flutter/techm"
@@ -473,12 +410,16 @@ committers:
   - username: AbdeMohlbi
     role: committer
   - username: ahmedsameha1
+    discord: "ahmedsameha1"
     role: committer
   - username: dbebawy
+    discord: "dbebawy"
     role: committer
   - username: FMorschel
+    discord: "fmorschel"
     role: committer
   - username: Gustl22
+    discord: "rebo222"
     role: committer
   - username: huycozy
     role: committer
@@ -490,8 +431,6 @@ committers:
     role: committer
   - username: navaronbracke
     role: committer
-  - username: planetmarshall
-    role: committer
   - username: rkishan516
     role: committer
   - username: stuartmorgan
@@ -502,94 +441,91 @@ committers:
 reviewers:
   # Members of @flutter/reviewers (Child of @flutter/flutter-hackers)
   # Granted GitHub Triage role
-  - username: adil192
-    role: reviewer
-  - username: bambinoua
-    role: reviewer
   - username: bleroux
     role: reviewer
   - username: cdeil
+    discord: "christophdeil"
     role: reviewer
   - username: chika3742
-    role: reviewer
-  - username: chinmaygarde
+    discord: "chika3742"
     role: reviewer
   - username: CodeDoctorDE
+    discord: "codedoctor"
     role: reviewer
   - username: csells
     role: reviewer
   - username: davidhicks980
     role: reviewer
   - username: davidmigloz
-    role: reviewer
-  - username: dzolotov
+    discord: "davidmigloz"
     role: reviewer
   - username: faheemabbas766
+    discord: "faheemabbas766"
     role: reviewer
   - username: gabrimatic
+    discord: "gabrimatic"
     role: reviewer
   - username: Hari-07
     role: reviewer
   - username: harshyadavDeveloper
+    discord: "dungeon_master_35024"
     role: reviewer
   - username: htrolle-epam
     grace_until: "2027-10-14"
     role: reviewer
   - username: illuminati1911
-    role: reviewer
-  - username: jason-simmons
+    discord: "illuminati911"
     role: reviewer
   - username: jwinarske
     role: reviewer
   - username: kaluli123123
-    role: reviewer
-  - username: kazbeksultanov
+    discord: "bxxasn"
     role: reviewer
   - username: khusantoy
-    role: reviewer
-  - username: kjxbyz
+    discord: "khusantoy"
     role: reviewer
   - username: koji-1009
-    role: reviewer
-  - username: krll-kov
+    discord: "koji-1009"
     role: reviewer
   - username: LahaLuhem
+    discord: "mooreslawyer"
     role: reviewer
   - username: lukemmtt
+    discord: "lukemmtt"
     role: reviewer
   - username: MarlonJD
+    discord: "marlonjd"
     role: reviewer
   - username: Mr-Pepe
+    discord: "pepe005177"
     role: reviewer
   - username: muhammadkamel
-    role: reviewer
-  - username: mvincentong
+    discord: "mu7ammadkamel"
     role: reviewer
   - username: nateshmbhat
+    discord: "nateshmbhat"
     role: reviewer
   - username: Ortes
+    discord: "_ortes"
     role: reviewer
   - username: piedcipher
     role: reviewer
-  - username: qeepcologne
-    role: reviewer
-  - username: ralph-bergmann
-    role: reviewer
-  - username: randomizedcoder
-    role: reviewer
   - username: RoarGronmo
+    discord: "roargronmo6055"
     role: reviewer
   - username: RobertOdrowaz
     role: reviewer
   - username: saibotma
+    discord: "saibotma"
     role: reviewer
   - username: sero583
-    role: reviewer
-  - username: simolus3
+    discord: "sero583"
     role: reviewer
   - username: sreevishnuqa
+    discord: "sreevishnuqa"
     role: reviewer
   - username: theprantadutta
+    discord: "theprantadutta"
     role: reviewer
   - username: tirth-patel-nc
     role: reviewer
@@ -800,8 +736,6 @@ dash_emeritus:
     role: emeritus
   - username: kmillikin
     role: emeritus
-  - username: kokoro-team
-    role: emeritus
   - username: kondoakio
     role: emeritus
   - username: KristinBi
@@ -940,8 +874,6 @@ dash_emeritus:
     role: emeritus
   - username: tomgilder
     role: emeritus
-  - username: tpiaggio
-    role: emeritus
   - username: trevorplant
     role: emeritus
   - username: tsurumotokdi
@@ -973,6 +905,7 @@ dash_emeritus:
   - username: xu-baolin
     role: emeritus
   - username: YeungKC
+    discord: "yeungkc"
     role: emeritus
   - username: yiiim
     role: emeritus
