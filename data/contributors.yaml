@@ -9,6 +9,7 @@ maintainers:
     - username: aam
       role: maintainer
     - username: abdallahshaban557
+      discord: "AbdallahShaban"
       role: maintainer
     - username: alexmarkov
       role: maintainer
@@ -19,6 +20,7 @@ maintainers:
     - username: andrewkolos
       role: maintainer
     - username: andywolff
+      discord: "andywolff"
       role: maintainer
     - username: apwilson
       role: maintainer
@@ -27,8 +29,10 @@ maintainers:
     - username: athomas
       role: maintainer
     - username: b-luk
+      discord: "bluk"
       role: maintainer
     - username: biggs0125
+      discord: "NateBiggs"
       role: maintainer
     - username: bkonyi
       role: maintainer
@@ -37,12 +41,14 @@ maintainers:
     - username: braedons
       role: maintainer
     - username: brianquinlan
+      discord: "bquinlan"
       role: maintainer
     - username: bwilkerson
       role: maintainer
     - username: camsim99
       role: maintainer
     - username: CarlosMendonca
+      discord: "Carlos.Mendonca"
       role: maintainer
     - username: cbracken
       role: maintainer
@@ -57,12 +63,14 @@ maintainers:
     - username: chwhelan
       role: maintainer
     - username: cj-radcliff
+      discord: "CoryRadcliff"
       role: maintainer
     - username: cligh
       role: maintainer
     - username: conooi
       role: maintainer
     - username: craiglabenz
+      discord: "Craig#0003"
       role: maintainer
     - username: davidmorgan
       role: maintainer
@@ -75,14 +83,17 @@ maintainers:
     - username: dkwingsmt
       role: maintainer
     - username: domesticmouse
+      discord: "DomesticMouse"
       role: maintainer
     - username: eernstg
       role: maintainer
     - username: elliette
+      discord: "elliette"
       role: maintainer
     - username: emckean
       role: maintainer
     - username: ericwindmill
+      discord: "ericwindmill"
       role: maintainer
     - username: essjay05
       role: maintainer
@@ -105,8 +116,10 @@ maintainers:
     - username: harryterkelsen
       role: maintainer
     - username: helin24
+      discord: "helin24"
       role: maintainer
     - username: hellohuanlin
+      discord: "hellohuanlin"
       role: maintainer
     - username: ievdokdm
       role: maintainer
@@ -115,6 +128,7 @@ maintainers:
     - username: itsjustkevin
       role: maintainer
     - username: jacobsimionato
+      discord: "jacobsimionato"
       role: maintainer
     - username: jakemac53
       role: maintainer
@@ -125,12 +139,15 @@ maintainers:
     - username: jesskuras
       role: maintainer
     - username: jesswrd
+      discord: "jesswrd"
       role: maintainer
     - username: jmagman
       role: maintainer
     - username: johnmccutchan
+      discord: "convexhulled"
       role: maintainer
     - username: johnniwinther
+      discord: "johnniwinther"
       role: maintainer
     - username: johnpryan
       role: maintainer
@@ -141,14 +158,17 @@ maintainers:
     - username: jrwang
       role: maintainer
     - username: jtmcdole
+      discord: "codefu"
       role: maintainer
     - username: justinmc
       role: maintainer
     - username: jwill
+      discord: "jwill"
       role: maintainer
     - username: jwren
       role: maintainer
     - username: jyameo
+      discord: "jasonwolf92"
       role: maintainer
     - username: kallentu
       role: maintainer
@@ -157,6 +177,7 @@ maintainers:
     - username: keertip
       role: maintainer
     - username: kentnguyen99
+      discord: "nguyenkent#5282"
       role: maintainer
     - username: kenzieschmoll
       role: maintainer
@@ -165,12 +186,15 @@ maintainers:
     - username: khanhnwin
       role: maintainer
     - username: lamek
+      discord: "lamenzo"
       role: maintainer
     - username: leafpetersen
+      discord: "leaf"
       role: maintainer
     - username: liamappelbe
       role: maintainer
     - username: loic-sharma
+      discord: "sharma.loic"
       role: maintainer
     - username: LongCatIsLooong
       role: maintainer
@@ -183,8 +207,10 @@ maintainers:
     - username: malandr2
       role: maintainer
     - username: mariamhas
+      discord: "mhasany"
       role: maintainer
     - username: Markzipan
+      discord: "markzipan"
       role: maintainer
     - username: maryx
       role: maintainer
@@ -201,6 +227,7 @@ maintainers:
     - username: mkustermann
       role: maintainer
     - username: mosuem
+      discord: "mosum"
       role: maintainer
     - username: mraleph
       role: maintainer
@@ -213,18 +240,22 @@ maintainers:
     - username: nshahan
       role: maintainer
     - username: okorohelijah
+      discord: "okorohelijah"
       role: maintainer
     - username: Piinks
       role: maintainer
     - username: pjkammer
+      discord: "pjkammer"
       role: maintainer
     - username: polina-c
+      discord: "polina.c"
       role: maintainer
     - username: pq
       role: maintainer
     - username: precision
       role: maintainer
     - username: QuncCccccc
+      discord: "qunc"
       role: maintainer
     - username: rakudrama
       role: maintainer
@@ -239,10 +270,12 @@ maintainers:
     - username: rmacnak-google
       role: maintainer
     - username: rodydavis
+      discord: "rodydavis"
       role: maintainer
     - username: rspier
       role: maintainer
     - username: Rusino
+      discord: "Rusino"
       role: maintainer
     - username: scheglov
       role: maintainer
@@ -261,14 +294,17 @@ maintainers:
     - username: snikiche
       role: maintainer
     - username: sokoloff06
+      discord: "visokolov"
       role: maintainer
     - username: sorensp-goog
       role: maintainer
     - username: srawlins
       role: maintainer
     - username: srujzs
+      discord: "srujzs"
       role: maintainer
     - username: sstrickl
+      discord: "sstrickl"
       role: maintainer
     - username: stereotype441
       role: maintainer
@@ -281,24 +317,29 @@ maintainers:
     - username: thagomizer
       role: maintainer
     - username: tpiaggio
+      discord: "tomypiaggio"
       role: maintainer
     - username: twerske
       role: maintainer
     - username: vashworth
+      discord: "vashworth"
       role: maintainer
     - username: victorsanni
+      discord: "victorsanni"
       role: maintainer
     - username: vpm238
       role: maintainer
     - username: vsmenon
       role: maintainer
     - username: walley892
+      discord: "walley892"
       role: maintainer
     - username: yjbanov
       role: maintainer
     - username: zanderso
       role: maintainer
     - username: zijiehe-google-com
+      discord: "ZiJieHe"
       role: maintainer
     - username: zxdan-git
       role: maintainer
@@ -308,6 +349,7 @@ maintainers:
       role: maintainer
     - username: bdero
       team: "@flutter/flutter_gpu"
+      discord: "bdero"
       role: maintainer
     - username: cs-carlos-vallejo
       team: "@flutter/cloudsufi"
@@ -330,36 +372,46 @@ maintainers:
       role: maintainer
     - username: Dipakkumarjena
       team: "@flutter/techm"
+      discord: "Dipakkumarjena"
       role: maintainer
     - username: dkbharti-glitch
       team: "@flutter/techm"
+      discord: "dkbharti-glitch"
       role: maintainer
     - username: Hixie
       team: "@flutter/partners"
+      discord: "Hixie#8080"
       role: maintainer
     - username: jokerttu
       team: "@flutter/codemate"
+      discord: "Squib"
       role: maintainer
     - username: juan-mora-google
       team: "@flutter/virtusa"
       role: maintainer
     - username: knopp
       team: "@flutter/canonical"
+      discord: "matt_kn"
       role: maintainer
     - username: mattkae
       team: "@flutter/canonical"
+      discord: "mattkae"
       role: maintainer
     - username: mbcorona
       team: "@flutter/tcs"
+      discord: "brunotw1"
       role: maintainer
     - username: mikaelkomu
       team: "@flutter/codemate"
+      discord: "mikaelkomu"
       role: maintainer
     - username: mmohankrishna-lab
       team: "@flutter/techm"
+      discord: "mmohankrishna-lab"
       role: maintainer
     - username: muralikrishmt
       team: "@flutter/techm"
+      discord: "muralikrishmt"
       role: maintainer
     - username: parlough
       team: "@flutter/partners"
@@ -372,21 +424,27 @@ maintainers:
       role: maintainer
     - username: puneetkukreja98
       team: "@flutter/tcs"
+      discord: "puneet98"
       role: maintainer
     - username: ranbeuer
       team: "@flutter/virtusa"
+      discord: "ranbeuer"
       role: maintainer
     - username: robert-ancell
       team: "@flutter/canonical"
+      discord: "robert.ancell"
       role: maintainer
     - username: ronit-cloudsufi
       team: "@flutter/cloudsufi"
+      discord: "ronitkishore"
       role: maintainer
     - username: samuli-codemate
       team: "@flutter/codemate"
+      discord: "samuli-codemate"
       role: maintainer
     - username: saurabh-mirajkar
       team: "@flutter/tcs"
+      discord: "saurabhmirajkar"
       role: maintainer
     - username: Saviq
       team: "@flutter/canonical"
@@ -422,10 +480,13 @@ committers:
     discord: "rebo222"
     role: committer
   - username: huycozy
+    discord: "erik.ng"
     role: committer
   - username: JavadAsadi
+    discord: "Javad_Asadi"
     role: committer
   - username: ksokolovskyi
+    discord: "ksokolovskyi"
     role: committer
   - username: Mairramer
     role: committer
@@ -436,12 +497,14 @@ committers:
   - username: stuartmorgan
     role: committer
   - username: ValentinVignal
+    discord: "valentinvignal"
     role: committer
 
 reviewers:
   # Members of @flutter/reviewers (Child of @flutter/flutter-hackers)
   # Granted GitHub Triage role
   - username: bleroux
+    discord: "brunoleroux"
     role: reviewer
   - username: cdeil
     discord: "christophdeil"
@@ -455,6 +518,7 @@ reviewers:
   - username: csells
     role: reviewer
   - username: davidhicks980
+    discord: "davidhicks980"
     role: reviewer
   - username: davidmigloz
     discord: "davidmigloz"
@@ -466,17 +530,20 @@ reviewers:
     discord: "gabrimatic"
     role: reviewer
   - username: Hari-07
+    discord: "hari-07"
     role: reviewer
   - username: harshyadavDeveloper
     discord: "dungeon_master_35024"
     role: reviewer
   - username: htrolle-epam
+    discord: "hildaa2462"
     grace_until: "2027-10-14"
     role: reviewer
   - username: illuminati1911
     discord: "illuminati911"
     role: reviewer
   - username: jwinarske
+    discord: "jwinarske#017"
     role: reviewer
   - username: kaluli123123
     discord: "bxxasn"
@@ -530,13 +597,16 @@ reviewers:
   - username: tirth-patel-nc
     role: reviewer
   - username: wolfenrain
+    discord: "wolfen"
     role: reviewer
   - username: zemanux
+    discord: "zemanux"
     role: reviewer
 
 dash_emeritus:
   # Honored alumni (External, non-org members on GitHub)
   - username: 0xZOne
+    discord: "0xZOne"
     role: emeritus
   - username: 324mao
     role: emeritus
@@ -553,8 +623,10 @@ dash_emeritus:
   - username: albertodev01
     role: emeritus
   - username: alestiago
+    discord: "alestiago"
     role: emeritus
   - username: AlexV525
+    discord: "AlexV525"
     role: emeritus
   - username: allisonryan0002
     role: emeritus
@@ -571,10 +643,12 @@ dash_emeritus:
   - username: AntonyKiragu
     role: emeritus
   - username: atrope
+    discord: "trope"
     role: emeritus
   - username: AustinGTI
     role: emeritus
   - username: AyushBherwani1998
+    discord: "ayushbherwnani"
     role: emeritus
   - username: azchohfi
     role: emeritus
@@ -587,10 +661,12 @@ dash_emeritus:
   - username: brianegan
     role: emeritus
   - username: bruno-garcia
+    discord: "brunogarcia"
     role: emeritus
   - username: bselwe
     role: emeritus
   - username: btobin
+    discord: "btobin"
     role: emeritus
   - username: budikhafiKLY
     role: emeritus
@@ -599,10 +675,13 @@ dash_emeritus:
   - username: CareF
     role: emeritus
   - username: chenglu
+    discord: "lucheng"
     role: emeritus
   - username: chinmoy12c
+    discord: "chinmoychakraborty"
     role: emeritus
   - username: chriscraws
+    discord: "epicycle"
     role: emeritus
   - username: cityxsuperapp
     role: emeritus
@@ -613,16 +692,19 @@ dash_emeritus:
   - username: collinjackson
     role: emeritus
   - username: dam-ease
+    discord: "Damilola Alimi#8793"
     role: emeritus
   - username: danagbemava-nc
     role: emeritus
   - username: darshankawar
+    discord: "darshan"
     role: emeritus
   - username: dclark-disney
     role: emeritus
   - username: diarmaidlindsay
     role: emeritus
   - username: diegogawenda
+    discord: "diegogawenda"
     role: emeritus
   - username: diegoveloper
     role: emeritus
@@ -643,14 +725,17 @@ dash_emeritus:
   - username: emrebuyukozkan
     role: emeritus
   - username: ened
+    discord: "seb"
     role: emeritus
   - username: enzoftware
     role: emeritus
   - username: erickzanardo
+    discord: "CptBlackPixel"
     role: emeritus
   - username: eseidel
     role: emeritus
   - username: exaby73
+    discord: "exabyt3"
     role: emeritus
   - username: farshad1489
     role: emeritus
@@ -659,20 +744,26 @@ dash_emeritus:
   - username: filiph
     role: emeritus
   - username: FirentisTFW
+    discord: "firentis"
     role: emeritus
   - username: FlutterIssues
     role: emeritus
   - username: FXschwartz
+    discord: "FXschwartz505"
     role: emeritus
   - username: gastonliz
+    discord: "gastonliz"
     role: emeritus
   - username: gianfrancopapa
     role: emeritus
   - username: gnprice
+    discord: "gnprice"
     role: emeritus
   - username: guoguo338
+    discord: "guoguo338"
     role: emeritus
   - username: hamdikahloun
+    discord: "Hamdi_Kahloun"
     role: emeritus
   - username: harri35
     role: emeritus
@@ -681,8 +772,10 @@ dash_emeritus:
   - username: helinanever
     role: emeritus
   - username: hgraceb
+    discord: "Flop"
     role: emeritus
   - username: HidenoriMatsubayashi
+    discord: "Hidenori.Matsubayashi"
     role: emeritus
   - username: hillelcoren
     role: emeritus
@@ -709,32 +802,40 @@ dash_emeritus:
   - username: jeroen-meijer
     role: emeritus
   - username: Jhon-Aires
+    discord: "elchon#0985"
     role: emeritus
   - username: jingshao-code
     role: emeritus
   - username: jnschulze
+    discord: "jnschulze"
     role: emeritus
   - username: jomblocoder
     role: emeritus
   - username: jorgecoca
     role: emeritus
   - username: jpnurmi
+    discord: "jpnurmi"
     role: emeritus
   - username: JsouLiang
+    discord: "Jsouliang"
     role: emeritus
   - username: Justian-SopraSteria
     role: emeritus
   - username: kaiceyd
     role: emeritus
   - username: kenvandine
+    discord: "kenvandine"
     role: emeritus
   - username: kevinburns426
+    discord: "kburnsvgv"
     role: emeritus
   - username: kinla004
     role: emeritus
   - username: Kirpal
+    discord: "kirpal"
     role: emeritus
   - username: kmillikin
+    discord: "newton_meter"
     role: emeritus
   - username: kondoakio
     role: emeritus
@@ -747,16 +848,21 @@ dash_emeritus:
   - username: leoafarias
     role: emeritus
   - username: linxuebin1990
+    discord: "linxuebin"
     role: emeritus
   - username: LinXunFeng
+    discord: "linxunfeng"
     role: emeritus
   - username: lucavenir
     role: emeritus
   - username: luckysmg
+    discord: "luckysmg"
     role: emeritus
   - username: MacarenaSantos
+    discord: "macasantos"
     role: emeritus
   - username: magicianA
+    discord: "magicianA"
     role: emeritus
   - username: maheshj01
     role: emeritus
@@ -767,6 +873,7 @@ dash_emeritus:
   - username: marwfair
     role: emeritus
   - username: matiasleyba
+    discord: "matiasss"
     role: emeritus
   - username: matsuda-shota
     role: emeritus
@@ -781,12 +888,14 @@ dash_emeritus:
   - username: maxp89
     role: emeritus
   - username: mchudy
+    discord: "mchudy"
     role: emeritus
   - username: Menshoz
     role: emeritus
   - username: mhadaily
     role: emeritus
   - username: milezabaleta
+    discord: "milenavgv"
     role: emeritus
   - username: miquelbeltran
     role: emeritus
@@ -813,8 +922,10 @@ dash_emeritus:
   - username: omatt
     role: emeritus
   - username: pedromassango
+    discord: "pedromassango"
     role: emeritus
   - username: pingbird
+    discord: "ping"
     role: emeritus
   - username: PoojaB26
     role: emeritus
@@ -827,14 +938,17 @@ dash_emeritus:
   - username: renefloor
     role: emeritus
   - username: Rexios80
+    discord: "Rexios"
     role: emeritus
   - username: rzambroni
+    discord: ".renzoz"
     role: emeritus
   - username: Salakar
     role: emeritus
   - username: scarletteliza
     role: emeritus
   - username: scutlight
+    discord: "scutlight"
     role: emeritus
   - username: SenseiMinimal
     role: emeritus
@@ -843,6 +957,7 @@ dash_emeritus:
   - username: simpson-peter
     role: emeritus
   - username: slightfoot
+    discord: "devangels"
     role: emeritus
   - username: SofiaRey
     role: emeritus
@@ -883,14 +998,17 @@ dash_emeritus:
   - username: vaind
     role: emeritus
   - username: valentinallavayol
+    discord: "valellavayol"
     role: emeritus
   - username: Vanethos
     role: emeritus
   - username: vickyduran
+    discord: "vduran"
     role: emeritus
   - username: wakita181009
     role: emeritus
   - username: wangying3426
+    discord: "wangying"
     role: emeritus
   - username: werainkhatri
     role: emeritus
@@ -908,10 +1026,12 @@ dash_emeritus:
     discord: "yeungkc"
     role: emeritus
   - username: yiiim
+    discord: "yiiim"
     role: emeritus
   - username: ymgn-dev
     role: emeritus
   - username: zhongwuzw
+    discord: "zhongwuzw"
     role: emeritus
   - username: Zudah228
     role: emeritus
