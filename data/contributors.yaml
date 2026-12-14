@@ -1,6 +1,6 @@
 # Flutter Contributor Ladder Roster
 # Source of truth for Flutter contributor roles and permissions.
-# Last updated: 2026-12-08
+# Last updated: 2026-12-14
 
 maintainers:
   # Maintainers on the Flutter team (@flutter/googlers and @flutter/partners)
@@ -314,8 +314,6 @@ maintainers:
       role: maintainer
     - username: tarrinneal
       role: maintainer
-    - username: thagomizer
-      role: maintainer
     - username: tpiaggio
       discord: "tomypiaggio"
       role: maintainer
@@ -377,6 +375,9 @@ maintainers:
     - username: dkbharti-glitch
       team: "@flutter/techm"
       discord: "dkbharti-glitch"
+      role: maintainer
+    - username: ernestomarquez-droid
+      team: "@flutter/cloudsufi"
       role: maintainer
     - username: Hixie
       team: "@flutter/partners"

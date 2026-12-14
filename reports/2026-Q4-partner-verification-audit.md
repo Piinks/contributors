@@ -21,6 +21,7 @@ This report records the Q4 2026 partner team verification audit for `@flutter/pa
 | @cs-rodrigo-canepa | `@flutter/cloudsufi` | Maintainer | 0 contributions |
 | @danielleon-cmd | `@flutter/cloudsufi` | Maintainer | 5 contributions |
 | @DiegoYeyoDev | `@flutter/cloudsufi` | Maintainer | 0 contributions |
+| @ernestomarquez-droid | `@flutter/cloudsufi` | Maintainer | 0 contributions |
 | @ronit-cloudsufi | `@flutter/cloudsufi` | Maintainer | 0 contributions |
 | @victogomez-cs | `@flutter/cloudsufi` | Maintainer | 15 contributions |
 | @jokerttu | `@flutter/codemate` | Maintainer | 0 contributions |
